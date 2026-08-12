@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title><%= title %></title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      max-width: 600px;
+      margin: 50px auto;
+      padding: 20px;
+      background: #f0f2f5;
+    }
+
+    nav {
+      background: white;
+      padding: 15px 20px;
+      border-radius: 8px;
+      margin-bottom: 25px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav a {
+      color: #007bff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      background: white;
+      border-radius: 8px;
+      padding: 30px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 20px 0;
+    }
+
+    ul li {
+      margin: 10px 0;
+      color: #555;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 20px;
+      color: #007bff;
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div>
+      <a href="/">Home</a>
+      <a href="/new">New Message</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1><%= title %></h1>
+    
+    <p>This is a mini message board application built with:</p>
+    <ul>
+      <li><strong>Node.js</strong> - JavaScript runtime</li>
+      <li><strong>Express</strong> - Web framework for Node.js</li>
+      <li><strong>EJS</strong> - Embedded JavaScript templating</li>
+    </ul>
+    
+    <p>📝 Feel free to leave a message for others to see!</p>
+    
+    <p><em>Created as part of <a href="https://www.theodinproject.com" target="_blank">The Odin Project</a> curriculum.</em></p>
+    
+    <a href="/" class="back-link">← Back to Home</a>
+  </div>
+</body>
+</html>
